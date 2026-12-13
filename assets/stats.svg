@@ -9,9 +9,9 @@
     <text x="22" y="164" font-size="13" fill="#E6F7FB">Contributed to:</text><text x="150" y="164" font-size="13" font-weight="700" fill="#56E5F6">3</text>
     <g transform="translate(262 98)">
       <circle r="30" fill="none" stroke="#56E5F6" stroke-opacity="0.18" stroke-width="6"/>
-      <circle r="30" fill="none" stroke="#56E5F6" stroke-width="6" stroke-linecap="round" stroke-dasharray="38.21 188.50" transform="rotate(-90)"/>
+      <circle r="30" fill="none" stroke="#56E5F6" stroke-width="6" stroke-linecap="round" stroke-dasharray="39.64 188.50" transform="rotate(-90)"/>
       <text text-anchor="middle" y="9" font-size="26" font-weight="700" fill="#56E5F6">C+</text>
     </g>
-    <text x="262" y="148" text-anchor="middle" font-size="10" fill="#7FA3B5">Top 80% (est.)</text>
+    <text x="262" y="148" text-anchor="middle" font-size="10" fill="#7FA3B5">Top 79% (est.)</text>
   </g>
 </svg>
